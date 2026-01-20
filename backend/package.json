@@ -1,0 +1,24 @@
+{
+  "name": "study-helper-backend",
+  "version": "1.0.0",
+  "description": "Backend for Study Helper - PDF Chat Application",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": ["pdf", "chat", "study"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "sqlite3": "^5.1.6",
+    "cors": "^2.8.5",
+    "pdf-parse": "^1.1.1",
+    "dotenv": "^16.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
